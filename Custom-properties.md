@@ -13,3 +13,6 @@ In de root van de pagina hebben wij de kleuren, fonts & fontweight toegevoegd. D
 We hebben ook nog een media querry toegoevoegd om de website wat beter responsive te maken maar die had niet heel veel te maken met custom properties.
 
 ![](https://cdn.discordapp.com/attachments/793090681010257933/1052529219986522142/Screenshot_2022-12-14_111425.jpg)
+
+In deze andere opdracht kan je ook zien dat ik verder gegaan ben met het gebruiken van custom properties.
+[Fix-The-Flow-interactive-website CSS](https://github.com/DaanCarst/fix-the-flow-interactive-website/blob/main/styles/main.css)
